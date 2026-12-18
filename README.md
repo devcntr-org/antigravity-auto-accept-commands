@@ -1,18 +1,18 @@
 <a id="readme-top"></a>
 <div align="center">
-  <a href="https://github.com/dev-centr/antigravity-auto-accept-commands/graphs/contributors"><img src="https://img.shields.io/github/contributors/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge" alt="Contributors"></a>
-  <a href="https://github.com/dev-centr/antigravity-auto-accept-commands/network/members"><img src="https://img.shields.io/github/forks/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge" alt="Forks"></a>
-  <a href="https://github.com/dev-centr/antigravity-auto-accept-commands/stargazers"><img src="https://img.shields.io/github/stars/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge" alt="Stargazers"></a>
-  <a href="https://github.com/dev-centr/antigravity-auto-accept-commands/issues"><img src="https://img.shields.io/github/issues/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge" alt="Issues"></a>
+  <a href="https://github.com/dev-centr/antigravity-auto-accept/graphs/contributors"><img src="https://img.shields.io/github/contributors/dev-centr/antigravity-auto-accept.svg?style=for-the-badge" alt="Contributors"></a>
+  <a href="https://github.com/dev-centr/antigravity-auto-accept/network/members"><img src="https://img.shields.io/github/forks/dev-centr/antigravity-auto-accept.svg?style=for-the-badge" alt="Forks"></a>
+  <a href="https://github.com/dev-centr/antigravity-auto-accept/stargazers"><img src="https://img.shields.io/github/stars/dev-centr/antigravity-auto-accept.svg?style=for-the-badge" alt="Stargazers"></a>
+  <a href="https://github.com/dev-centr/antigravity-auto-accept/issues"><img src="https://img.shields.io/github/issues/dev-centr/antigravity-auto-accept.svg?style=for-the-badge" alt="Issues"></a>
 
   <h3 align="center">Antigravity Auto-Accept</h3>
 
   <p align="center">
     Cursor extension: status bar toggle to auto-accept Antigravity agent action requests.<br />
     <br />
-    <a href="https://github.com/dev-centr/antigravity-auto-accept-commands/issues">Report Bug</a>
+    <a href="https://github.com/dev-centr/antigravity-auto-accept/issues">Report Bug</a>
     &middot;
-    <a href="https://github.com/dev-centr/antigravity-auto-accept-commands/issues">Request Feature</a>
+    <a href="https://github.com/dev-centr/antigravity-auto-accept/issues">Request Feature</a>
   </p>
 </div>
 
@@ -55,18 +55,18 @@ Click the Status Bar icon to toggle automation. Use the command palette and sear
 
 DevCentr.org — support@devcentr.org
 
-Project Link: https://github.com/dev-centr/antigravity-auto-accept-commands
+Project Link: https://github.com/dev-centr/antigravity-auto-accept
 
 Site: https://devcentr.org
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- MARKDOWN LINKS & IMAGES -->
-[contributors-shield]: https://img.shields.io/github/contributors/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge
-[contributors-url]: https://github.com/dev-centr/antigravity-auto-accept-commands/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge
-[forks-url]: https://github.com/dev-centr/antigravity-auto-accept-commands/network/members
-[stars-shield]: https://img.shields.io/github/stars/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge
-[stars-url]: https://github.com/dev-centr/antigravity-auto-accept-commands/stargazers
-[issues-shield]: https://img.shields.io/github/issues/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge
-[issues-url]: https://github.com/dev-centr/antigravity-auto-accept-commands/issues
+[contributors-shield]: https://img.shields.io/github/contributors/dev-centr/antigravity-auto-accept.svg?style=for-the-badge
+[contributors-url]: https://github.com/dev-centr/antigravity-auto-accept/graphs/contributors
+[forks-shield]: https://img.shields.io/github/forks/dev-centr/antigravity-auto-accept.svg?style=for-the-badge
+[forks-url]: https://github.com/dev-centr/antigravity-auto-accept/network/members
+[stars-shield]: https://img.shields.io/github/stars/dev-centr/antigravity-auto-accept.svg?style=for-the-badge
+[stars-url]: https://github.com/dev-centr/antigravity-auto-accept/stargazers
+[issues-shield]: https://img.shields.io/github/issues/dev-centr/antigravity-auto-accept.svg?style=for-the-badge
+[issues-url]: https://github.com/dev-centr/antigravity-auto-accept/issues

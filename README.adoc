@@ -8,34 +8,34 @@ ifdef::env-github[]
 ++++
 <a id="readme-top"></a>
 <div align="center">
-<a href="https://github.com/dev-centr/antigravity-auto-accept-commands/graphs/contributors"><img src="https://img.shields.io/github/contributors/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge" alt="Contributors"></a>
-<a href="https://github.com/dev-centr/antigravity-auto-accept-commands/network/members"><img src="https://img.shields.io/github/forks/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge" alt="Forks"></a>
-<a href="https://github.com/dev-centr/antigravity-auto-accept-commands/stargazers"><img src="https://img.shields.io/github/stars/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge" alt="Stars"></a>
-<a href="https://github.com/dev-centr/antigravity-auto-accept-commands/issues"><img src="https://img.shields.io/github/issues/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge" alt="Issues"></a>
+<a href="https://github.com/dev-centr/antigravity-auto-accept/graphs/contributors"><img src="https://img.shields.io/github/contributors/dev-centr/antigravity-auto-accept.svg?style=for-the-badge" alt="Contributors"></a>
+<a href="https://github.com/dev-centr/antigravity-auto-accept/network/members"><img src="https://img.shields.io/github/forks/dev-centr/antigravity-auto-accept.svg?style=for-the-badge" alt="Forks"></a>
+<a href="https://github.com/dev-centr/antigravity-auto-accept/stargazers"><img src="https://img.shields.io/github/stars/dev-centr/antigravity-auto-accept.svg?style=for-the-badge" alt="Stars"></a>
+<a href="https://github.com/dev-centr/antigravity-auto-accept/issues"><img src="https://img.shields.io/github/issues/dev-centr/antigravity-auto-accept.svg?style=for-the-badge" alt="Issues"></a>
 <br />
 <h3 align="center">Antigravity Auto-Accept Extension</h3>
 <p align="center">
 Cursor / Antigravity status-bar toggle to auto-accept agent action requests (`run_command`, browser, file edits).<br /><br />
-<a href="https://github.com/dev-centr/antigravity-auto-accept-commands/issues">Report Bug</a>
+<a href="https://github.com/dev-centr/antigravity-auto-accept/issues">Report Bug</a>
 &middot;
-<a href="https://github.com/dev-centr/antigravity-auto-accept-commands/issues">Request Feature</a>
+<a href="https://github.com/dev-centr/antigravity-auto-accept/issues">Request Feature</a>
 </p>
 </div>
 ++++
 endif::[]
 
 ifndef::env-github[]
-image:https://img.shields.io/github/contributors/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge[Contributors,link=https://github.com/dev-centr/antigravity-auto-accept-commands/graphs/contributors]
-image:https://img.shields.io/github/forks/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge[Forks,link=https://github.com/dev-centr/antigravity-auto-accept-commands/network/members]
-image:https://img.shields.io/github/stars/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge[Stars,link=https://github.com/dev-centr/antigravity-auto-accept-commands/stargazers]
-image:https://img.shields.io/github/issues/dev-centr/antigravity-auto-accept-commands.svg?style=for-the-badge[Issues,link=https://github.com/dev-centr/antigravity-auto-accept-commands/issues]
+image:https://img.shields.io/github/contributors/dev-centr/antigravity-auto-accept.svg?style=for-the-badge[Contributors,link=https://github.com/dev-centr/antigravity-auto-accept/graphs/contributors]
+image:https://img.shields.io/github/forks/dev-centr/antigravity-auto-accept.svg?style=for-the-badge[Forks,link=https://github.com/dev-centr/antigravity-auto-accept/network/members]
+image:https://img.shields.io/github/stars/dev-centr/antigravity-auto-accept.svg?style=for-the-badge[Stars,link=https://github.com/dev-centr/antigravity-auto-accept/stargazers]
+image:https://img.shields.io/github/issues/dev-centr/antigravity-auto-accept.svg?style=for-the-badge[Issues,link=https://github.com/dev-centr/antigravity-auto-accept/issues]
 
 = Antigravity Auto-Accept Extension
 
 Cursor / Antigravity status-bar toggle to auto-accept agent action requests (`run_command`, browser, file edits).
 
-link:https://github.com/dev-centr/antigravity-auto-accept-commands/issues[Report Bug] ·
-link:https://github.com/dev-centr/antigravity-auto-accept-commands/issues[Request Feature]
+link:https://github.com/dev-centr/antigravity-auto-accept/issues[Report Bug] ·
+link:https://github.com/dev-centr/antigravity-auto-accept/issues[Request Feature]
 endif::[]
 
 ++++
@@ -113,5 +113,5 @@ Fork the repo, create a feature branch, commit, push, and open a pull request.
 
 DevCentr.org — support@devcentr.org
 
-* Project: https://github.com/dev-centr/antigravity-auto-accept-commands
+* Project: https://github.com/dev-centr/antigravity-auto-accept
 * Site: https://devcentr.org
